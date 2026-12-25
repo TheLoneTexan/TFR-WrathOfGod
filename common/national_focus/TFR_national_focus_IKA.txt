@@ -1968,25 +1968,13 @@ focus_tree = {
 	focus = {
 		id = IKA_a_holy_economy
 		icon = GFX_focus_IKA_a_holy_economy
-		relative_position_id = IKA_holy_council_of_america
+		relative_position_id = IKA_the_servants_of_babylon
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		x = -18
-		y = 2
+		x = 5
+		y = 0
 		cost = 4
-		prerequisite = {
-				focus = IKA_the_pilgrims
-			    focus = IKA_the_apostles
-				focus = IKA_the_redeemers
-		}
-		allow_branch = {
-    		OR = {
-        		has_country_flag = IKA_shea_elected
-        		has_country_flag = IKA_spitz_elected
-        		has_country_flag = IKA_anderson_elected
-    		}
-		}
 		completion_reward = {
 		}
 	}
@@ -2429,25 +2417,13 @@ focus_tree = {
 	focus = {
 		id = IKA_assyria_at_the_gates
 		icon = GFX_focus_IKA_assyria_at_the_gates
-		relative_position_id = IKA_holy_council_of_america
+		relative_position_id = IKA_the_red_devil
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
-		x = 18
-		y = 2
+		x = -8
+		y = 0
 		cost = 4
-		prerequisite = {
-				focus = IKA_the_pilgrims
-			    focus = IKA_the_apostles
-				focus = IKA_the_redeemers
-		}
-		allow_branch = {
-    		OR = {
-        		has_country_flag = IKA_shea_elected
-        		has_country_flag = IKA_spitz_elected
-        		has_country_flag = IKA_anderson_elected
-    		}
-		}
 		completion_reward = {
 		army_experience = 100
 		}
