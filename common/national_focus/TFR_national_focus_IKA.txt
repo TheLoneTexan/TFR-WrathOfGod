@@ -324,8 +324,8 @@ focus_tree = {
 		}
 	}
 	focus = {
-		id = IKA_servants_of_molech
-		icon = GFX_focus_IKA_servants_of_molech
+		id = IKA_servants_of_moloch
+		icon = GFX_focus_IKA_servants_of_moloch
 		relative_position_id = IKA_valley_of_death
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
@@ -375,7 +375,7 @@ focus_tree = {
 	focus = {
 		id = IKA_rejecting_satan
 		icon = GFX_focus_IKA_rejecting_satan
-		relative_position_id = IKA_servants_of_molech
+		relative_position_id = IKA_servants_of_moloch
 		search_filters = {
 			FOCUS_FILTER_WAR_SUPPORT
 		}
@@ -383,7 +383,7 @@ focus_tree = {
 		y = 1
 		cost = 4
 		prerequisite = {
-			focus = IKA_servants_of_molech
+			focus = IKA_servants_of_moloch
 		}
 		prerequisite = {
 			focus = IKA_chariots_of_iron
